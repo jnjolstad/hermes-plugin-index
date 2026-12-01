@@ -1,0 +1,9 @@
+{
+  "name": "delta-branch",
+  "description": "Pinned to a branch name instead of a SHA",
+  "author": "Cy Example",
+  "tags": ["misc"],
+  "repo": "https://github.com/example/delta",
+  "commit": "main",
+  "hermes_compat": ">=0.5"
+}
