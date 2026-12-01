@@ -1,0 +1,9 @@
+{
+  "name": "beta-notify",
+  "description": "Send notifications to Slack channels",
+  "author": "Bob Example",
+  "tags": ["notify", "slack"],
+  "repo": "https://gitlab.com/example/beta-notify",
+  "commit": "fedcba9876543210fedcba9876543210fedcba98",
+  "hermes_compat": ">=0.6"
+}
