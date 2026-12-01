@@ -1,0 +1,9 @@
+{
+  "name": "epsilon-http",
+  "description": "Plain http repo URL",
+  "author": "Di Example",
+  "tags": ["misc"],
+  "repo": "http://github.com/example/epsilon",
+  "commit": "0123456789abcdef0123456789abcdef01234567",
+  "hermes_compat": ">=0.5"
+}
