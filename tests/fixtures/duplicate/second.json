@@ -1,0 +1,9 @@
+{
+  "name": "Alpha-Tools",
+  "description": "Second copy, differs only by case in name",
+  "author": "Someone Else",
+  "tags": ["memory"],
+  "repo": "https://github.com/other/alpha-tools",
+  "commit": "fedcba9876543210fedcba9876543210fedcba98",
+  "hermes_compat": ">=0.6"
+}
