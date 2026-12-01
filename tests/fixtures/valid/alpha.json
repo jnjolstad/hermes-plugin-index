@@ -1,0 +1,9 @@
+{
+  "name": "alpha-tools",
+  "description": "Shell helpers for memory search",
+  "author": "Ada Example",
+  "tags": ["memory", "search"],
+  "repo": "https://github.com/example/alpha-tools",
+  "commit": "0123456789abcdef0123456789abcdef01234567",
+  "hermes_compat": ">=0.5,<1.0"
+}
