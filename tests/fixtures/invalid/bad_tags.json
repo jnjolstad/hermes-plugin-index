@@ -1,0 +1,9 @@
+{
+  "name": "eta-bad-tags",
+  "description": "Tags given as a string, not a list",
+  "author": "Ed Example",
+  "tags": "memory",
+  "repo": "https://github.com/example/eta",
+  "commit": "0123456789abcdef0123456789abcdef01234567",
+  "hermes_compat": ">=0.5"
+}
